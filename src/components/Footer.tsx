@@ -1,12 +1,9 @@
-import { Link } from "react-router-dom";
+import {Link} from "react-router";
 
-export default function Footer() {
-    return (
+export default function Footer(){
+    return(
         <footer>
-            <p>
-                &copy; 2026 Nolan Mackie |{" "}
-                <Link to="/credits/credits.html">Credits</Link>
-            </p>
+            <p>All Rights Reserved by Nolan Mackie <Link to="">Credits</Link> </p>
         </footer>
     );
 }
